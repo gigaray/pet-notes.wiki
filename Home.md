@@ -2,5 +2,5 @@
 |:-|:-|:-|:-|
 |Multiparty Computation| Parties don't divulge private data to other parties, but they can compute and arrive at a mutually desired result| Cohort calculates the average salary without disclosing individual salary| Fraud detection, feature aggregation across private datasets |
 |Tokenization | As a de-identification Technique used to remove personal and/or confidential information.  Types include length-preserving , format-preserving and random vs consistent |Input: Name Output:<Token>|Data obfuscation that swaps sensitive data for tokens and tokens have no exploitable value.|
-
+|K-anonymization |As a de-identification Technique - it is | |"Safety in numbers"|
 |--|--|-|-|
