@@ -11,7 +11,7 @@
 |Synthetic data|
 |Trusted Execution Env|
 |Data Privacy Vault|
-|--|--|-|-|
+
 
 
 - Anonymized data can be re-identified by linking data with another dataset.
